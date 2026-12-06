@@ -725,7 +725,7 @@
     handleSignatureEvent(event, officeDeps(), "fromChanged", "from");
   }
   function onMessageSendHandler(event) {
-    handleSendEvent(event, officeDeps());
+    event.completed({ allowEvent: true });
   }
   var HANDLERS = {
     onNewMessageComposeHandler,
